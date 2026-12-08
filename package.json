@@ -28,7 +28,7 @@
   },
   "homepage": "https://github.com/jayriddle/warpdiff#readme",
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "yaml": "2.9.1"
   }
 }
